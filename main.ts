@@ -1,12 +1,17 @@
-// A working best-game-01 entry (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. A starting point, not a winner: Block Dodger, a
-// plain 2D canvas game where a paddle dodges falling blocks and catches coins, with a title screen,
-// score, lives and levels, game over and restart, flat colours and no sound. Build your own game
-// (any genre, any library you vendor under game/, or none), put your 3 or 4 PNG or JPEG screenshots
-// in screenshots/ (the first by name is the cover) and run it.
+// Emberfin Cove — One Golden Day of Fishing (Node 22, standard library only).
+// The game is this directory's game/ folder: plain static files a desktop browser loads
+// offline (game/index.html + one ES module, no library, no network request, no assets —
+// every fish, wave and coin is drawn in code and every sound is a tiny WebAudio synth).
+// This program hands it in: it copies game/ and screenshots/ to /output and writes
+// /output/dossier.json, the summary the judge reads, with the vendored make.fun library.
+//
+// The game: cast from a lantern-lit dock into a cove that runs dawn to dusk in one
+// sitting. Hold to charge the cast, watch real fish shadows cruise and home in on the
+// bobber, strike on the plunge, then fight the fish on a tension line — reel to gain,
+// ease off through its surges or the line snaps. Twelve species (common minnow to the
+// legendary Emberfin that stirs at dusk) are weighed, priced and written into the day's
+// catch log; coins buy rod, lure and line upgrades at the dockside shop, and four day
+// quests pay bonuses. The light, the species mix and the fireflies change with the hour.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
